@@ -3378,5 +3378,25 @@
   "title": "Plugins may not work offline until opened once online",
   "for": "[claude] Plugins aren't available offline until opened once online",
   "area": "feature"
+ },
+ "lexbox#3094": {
+  "title": "Smaller FW Lite releases without unused debug map files",
+  "for": "Stop generating source maps for FwLite viewer builds",
+  "area": "backstage"
+ },
+ "lexbox#3093": {
+  "title": "AI agents can commit and push without asking first",
+  "for": "Let agents commit and push without asking first",
+  "area": "backstage"
+ },
+ "lexbox#3092": {
+  "title": "Updated the sync library FW Lite is built on",
+  "for": "[claude] Update Harmony to 0.2.1-rc.498",
+  "area": "backstage"
+ },
+ "lexbox#3091": {
+  "title": "Part of speech abbreviation and description sync with FieldWorks",
+  "for": "[claude] Sync part of speech abbreviation and description",
+  "area": "data"
  }
 }
