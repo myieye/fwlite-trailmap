@@ -3398,5 +3398,25 @@
   "title": "Part of speech abbreviation and description sync with FieldWorks",
   "for": "[claude] Sync part of speech abbreviation and description",
   "area": "data"
+ },
+ "lexbox#3098": {
+  "title": "Closing a FieldWorks project frees its memory once nothing uses it",
+  "for": "Close an FwData project once the viewer closes it and nothing else uses it",
+  "area": "fix"
+ },
+ "lexbox#3097": {
+  "title": "App starts with less memory by leaving demo data out of the bundle",
+  "for": "Keep the demo project's entry data out of the production startup bundle",
+  "area": "fix"
+ },
+ "lexbox#3096": {
+  "title": "Closed text editors no longer pile up and slow the app down",
+  "for": "Stop destroyed rich-text editors from staying subscribed to the location",
+  "area": "fix"
+ },
+ "lexbox#3095": {
+  "title": "A failed project open can be retried, and activity list loads",
+  "for": "Retry failed project migrations and fix unfiltered activity requests",
+  "area": "fix"
  }
 }
