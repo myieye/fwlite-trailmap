@@ -3418,5 +3418,10 @@
   "title": "A failed project open can be retried, and activity list loads",
   "for": "Retry failed project migrations and fix unfiltered activity requests",
   "area": "fix"
+ },
+ "harmony#182": {
+  "title": "Design note: automatic follow-on changes when an entry changes",
+  "for": "Dynamic changes: reactions to an entity's state changing",
+  "area": "backstage"
  }
 }
