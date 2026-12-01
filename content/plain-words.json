@@ -3325,8 +3325,8 @@
   "area": "feature"
  },
  "lexbox#3089": {
-  "title": "Multi-select choices save as you tick them",
-  "for": "[claude] Save each multi-select toggle as it happens",
+  "title": "Multi-select ticks save right away, so Next enables in Tasks",
+  "for": "[claude] Write multi-select ticks at once, save when the list closes",
   "area": "fix"
  },
  "lexbox#3086": {
@@ -3395,8 +3395,8 @@
   "area": "backstage"
  },
  "lexbox#3091": {
-  "title": "Part of speech abbreviation and description sync with FieldWorks",
-  "for": "[claude] Sync part of speech abbreviation and description",
+  "title": "Part of speech abbreviations sync with FieldWorks",
+  "for": "[claude] Sync part of speech abbreviation",
   "area": "data"
  },
  "lexbox#3098": {
@@ -3423,5 +3423,25 @@
   "title": "Design note: automatic follow-on changes when an entry changes",
   "for": "Dynamic changes: reactions to an entity's state changing",
   "area": "backstage"
+ },
+ "lexbox#3109": {
+  "title": "A flaky update download test is made reliable",
+  "for": "[claude] Wait for the last progress report in the update proxy test",
+  "area": "backstage"
+ },
+ "lexbox#3108": {
+  "title": "Large entry lists load in chunks using much less memory",
+  "for": "[claude] Stream CRDT entry lists in chunks",
+  "area": "backstage"
+ },
+ "lexbox#3106": {
+  "title": "Unused test-only filter code removed",
+  "for": "[claude] Remove the test-only CompiledFilter",
+  "area": "backstage"
+ },
+ "lexbox#3105": {
+  "title": "Open multi-select lists show a clear Done button",
+  "for": "Show how to close an open select",
+  "area": "feature"
  }
 }
