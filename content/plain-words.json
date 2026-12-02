@@ -3390,8 +3390,8 @@
   "area": "backstage"
  },
  "lexbox#3092": {
-  "title": "Updated the sync library FW Lite is built on",
-  "for": "[claude] Update Harmony to 0.2.1-rc.498",
+  "title": "Sync library updated to a newer version",
+  "for": "Update Harmony to 0.2.1-rc.498",
   "area": "backstage"
  },
  "lexbox#3091": {
@@ -3436,12 +3436,47 @@
  },
  "lexbox#3106": {
   "title": "Unused test-only filter code removed",
-  "for": "[claude] Remove the test-only CompiledFilter",
+  "for": "Remove the test-only CompiledFilter",
   "area": "backstage"
  },
  "lexbox#3105": {
   "title": "Open multi-select lists show a clear Done button",
   "for": "Show how to close an open select",
+  "area": "feature"
+ },
+ "lexbox#3119": {
+  "title": "Long pick lists, like semantic domains, open faster",
+  "for": "[claude] Render select options a page at a time",
+  "area": "feature"
+ },
+ "lexbox#3122": {
+  "title": "Android Updates dialog points to Google Play",
+  "for": "[claude] Point Android users to Google Play in the Updates dialog",
+  "area": "devices"
+ },
+ "lexbox#3123": {
+  "title": "Less database noise in server telemetry",
+  "for": "[claude] Drop EF spans and Quartz polling spans from LexBox-Api telemetry",
+  "area": "backstage"
+ },
+ "lexbox#3121": {
+  "title": "Sync result counts use your locale, like 34,899",
+  "for": "Format CRDT sync result counts in the user's locale",
+  "area": "feature"
+ },
+ "lexbox#3111": {
+  "title": "Typing while the next entry loads no longer gets lost",
+  "for": "Stop the outgoing entry taking input while the next entry loads",
+  "area": "fix"
+ },
+ "lexbox#3120": {
+  "title": "Fewer duplicate telemetry events per database query",
+  "for": "[claude] Emit one telemetry event per Postgres query",
+  "area": "backstage"
+ },
+ "lexbox#3110": {
+  "title": "Complex forms shown under the senses they use",
+  "for": "[claude] Show complex forms under the senses they use",
   "area": "feature"
  }
 }
