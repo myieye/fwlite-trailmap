@@ -3478,5 +3478,75 @@
   "title": "Complex forms shown under the senses they use",
   "for": "[claude] Show complex forms under the senses they use",
   "area": "feature"
+ },
+ "lexbox#3143": {
+  "title": "Plugins can now be used on Android",
+  "for": "[claude] Turn on plugins for Android",
+  "area": "feature"
+ },
+ "lexbox#3139": {
+  "title": "Search results swap in at once instead of flashing blank rows",
+  "for": "[claude] Swap search results in once instead of flashing skeletons",
+  "area": "feature"
+ },
+ "lexbox#3142": {
+  "title": "Lexicon tab icon stays visible in dark themes",
+  "for": "[claude] Use the reversed FW Lite logo for Lexicon tabs in dark themes",
+  "area": "fix"
+ },
+ "lexbox#3141": {
+  "title": "Entry list stays where you scrolled, with a Show selected button",
+  "for": "[claude] Follow the selected entry only while it's on screen",
+  "area": "feature"
+ },
+ "lexbox#3138": {
+  "title": "Example plugins reworked with a shared look and fixes",
+  "for": "[claude] Review and rework the example plugins",
+  "area": "feature"
+ },
+ "lexbox#3136": {
+  "title": "Server job scheduler upgraded to Quartz 4",
+  "for": "[claude] Upgrade to Quartz 4.7 and AppAny Quartz migrations 0.6.3",
+  "area": "backstage"
+ },
+ "lexbox#3137": {
+  "title": "Upgrade to EF Core 11 and .NET 11 packages",
+  "for": "[claude] Upgrade to EF Core 11 and .NET 11 packages",
+  "area": "backstage"
+ },
+ "lexbox#3130": {
+  "title": "Frontend development dependencies updated",
+  "for": "[claude] Bump frontend development dependencies",
+  "area": "backstage"
+ },
+ "lexbox#3129": {
+  "title": "Frontend production dependencies updated",
+  "for": "[claude] Bump frontend production dependencies",
+  "area": "backstage"
+ },
+ "lexbox#3128": {
+  "title": "NET 10 servicing and compatible packages updated",
+  "for": "[claude] Bump .NET 10 servicing and compatible NuGet packages",
+  "area": "backstage"
+ },
+ "lexbox#3127": {
+  "title": "Docs site moves to TypeScript 7",
+  "for": "[claude] Bump typescript to 7.0.2 in docs/site",
+  "area": "backstage"
+ },
+ "harmony#184": {
+  "title": "Sync library supports changes derived from other changes",
+  "for": "Add dynamic changes: emitted changes and reactions",
+  "area": "backstage"
+ },
+ "harmony#183": {
+  "title": "Sync library moves to .NET 11 and EF Core 11",
+  "for": "[claude] Move to .NET 11 and EF Core 11 native complex-property indexes",
+  "area": "backstage"
+ },
+ "lexbox#3140": {
+  "title": "Idea: faster entry lookup in large projects with headword sort",
+  "for": "[claude] Speed up CRDT GetEntryIndex for headword sort by counting rows that sort before the entry",
+  "area": "backstage"
  }
 }
