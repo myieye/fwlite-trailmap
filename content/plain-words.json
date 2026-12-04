@@ -3548,5 +3548,25 @@
   "title": "Idea: faster entry lookup in large projects with headword sort",
   "for": "[claude] Speed up CRDT GetEntryIndex for headword sort by counting rows that sort before the entry",
   "area": "backstage"
+ },
+ "lexbox#3146": {
+  "title": "Sorting matches between phone and computer for all writing systems",
+  "for": "Sort writing systems without imported collation through ICU",
+  "area": "fix"
+ },
+ "lexbox#3145": {
+  "title": "Deleting a part of speech keeps its sub-parts when syncing",
+  "for": "Keep sub-parts of speech and tolerate missing ids in FwData deletes",
+  "area": "data"
+ },
+ "lexbox#3144": {
+  "title": "Plugins can record audio and take photos with your approval",
+  "for": "[claude] Let plugins record audio and capture photos",
+  "area": "feature"
+ },
+ "harmony#186": {
+  "title": "Deleting linked items gives the same result on every device",
+  "for": "[claude] Cascade deletes from each entity's latest snapshot, in id order",
+  "area": "data"
  }
 }
