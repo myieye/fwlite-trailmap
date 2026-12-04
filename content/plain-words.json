@@ -3541,7 +3541,7 @@
  },
  "harmony#183": {
   "title": "Sync library moves to .NET 11 and EF Core 11",
-  "for": "[claude] Move to .NET 11 and EF Core 11 native complex-property indexes",
+  "for": "Move to .NET 11 and EF Core 11 native complex-property indexes",
   "area": "backstage"
  },
  "lexbox#3140": {
@@ -3566,7 +3566,27 @@
  },
  "harmony#186": {
   "title": "Deleting linked items gives the same result on every device",
-  "for": "[claude] Cascade deletes from each entity's latest snapshot, in id order",
+  "for": "Cascade deletes from each entity's latest snapshot, in id order",
   "area": "data"
+ },
+ "lexbox#3151": {
+  "title": "Filters treat upper and lower case the same on every project type",
+  "for": "Fix CRDT filter case handling and ignore case in viewer filters",
+  "area": "fix"
+ },
+ "lexbox#3148": {
+  "title": "Search code comment corrected: definitions are not matched",
+  "for": "Drop definitions from the FilterAndRank doc comment",
+  "area": "backstage"
+ },
+ "lexbox#3147": {
+  "title": "IPA and combining marks display correctly instead of as boxes",
+  "for": "[claude] Bundle the full Noto Sans so IPA marks render",
+  "area": "fix"
+ },
+ "lexbox#3150": {
+  "title": "Entry search gets options for diacritics, case, field and match mode",
+  "for": "Entry search: options for diacritics, case, symbols, field, and match mode",
+  "area": "feature"
  }
 }
