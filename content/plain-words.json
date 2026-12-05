@@ -3588,5 +3588,10 @@
   "title": "Entry search gets options for diacritics, case, field and match mode",
   "for": "Entry search: options for diacritics, case, symbols, field, and match mode",
   "area": "feature"
+ },
+ "lexbox#3153": {
+  "title": "List options stay open after you pick Simple or Preview",
+  "for": "Keep the list options open after picking a list mode",
+  "area": "fix"
  }
 }
