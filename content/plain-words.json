@@ -3608,5 +3608,10 @@
   "title": "Local FW Lite API no longer open to every website in the extension",
   "for": "[claude] Platform.Bible extension forces CorsAllowAny — likely unnecessary, and risky once login lands",
   "area": "backstage"
+ },
+ "lexbox#3126": {
+  "title": "Paratext extension updated from its starter template",
+  "for": "Sync updates from extension template",
+  "area": "backstage"
  }
 }
