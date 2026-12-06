@@ -3593,5 +3593,20 @@
   "title": "List options stay open after you pick Simple or Preview",
   "for": "Keep the list options open after picking a list mode",
   "area": "fix"
+ },
+ "lexbox#3152": {
+  "title": "Extension can read all of a lexicon's writing systems",
+  "for": "Expose a lexicon's writing systems through the entry service",
+  "area": "feature"
+ },
+ "lexbox#3149": {
+  "title": "Lexicon entry queries can filter by specific fields",
+  "for": "Add field filters to the lexicon entry query",
+  "area": "feature"
+ },
+ "lexbox#2449": {
+  "title": "Local FW Lite API no longer open to every website in the extension",
+  "for": "[claude] Platform.Bible extension forces CorsAllowAny — likely unnecessary, and risky once login lands",
+  "area": "backstage"
  }
 }
