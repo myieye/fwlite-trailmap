@@ -3673,5 +3673,20 @@
   "title": "Analytics turned off in iOS and Android smoke tests",
   "for": "Turn analytics off in the iOS and Android smoke tests",
   "area": "backstage"
+ },
+ "lexbox#3178": {
+  "title": "Login tokens can only reach what their permissions allow",
+  "for": "Tighten scope enforcement for tokens and sessions",
+  "area": "backstage"
+ },
+ "lexbox#3179": {
+  "title": "Tests for example sentences lost when a merged entry is deleted",
+  "for": "Add skipped tests for example sentences lost under a deleted entry",
+  "area": "backstage"
+ },
+ "lexbox#3177": {
+  "title": "Webonary can sign in with Lexbox and read your projects",
+  "for": "Add Webonary OAuth client",
+  "area": "feature"
  }
 }
