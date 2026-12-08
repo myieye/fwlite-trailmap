@@ -3613,5 +3613,65 @@
   "title": "Paratext extension updated from its starter template",
   "for": "Sync updates from extension template",
   "area": "backstage"
+ },
+ "lexbox#3174": {
+  "title": "Mac auto-update downloads and installs the new version",
+  "for": "[claude] Make Mac auto-update actually install",
+  "area": "devices"
+ },
+ "lexbox#3167": {
+  "title": "Custom views list has clear Use, Edit and Delete buttons",
+  "for": "[claude] Add Use, Edit and Delete actions to Manage Custom Views rows",
+  "area": "feature"
+ },
+ "lexbox#3176": {
+  "title": "Opening an entry no longer flashes a loading spinner",
+  "for": "Show the entry loading spinner only when a load takes over 300ms",
+  "area": "fix"
+ },
+ "lexbox#3173": {
+  "title": "Filters can match text ignoring case or accents like search",
+  "for": "[claude] Add Gridify text operators that match like search",
+  "area": "feature"
+ },
+ "lexbox#3172": {
+  "title": "Deleted media never uploaded now reports not found, not an error",
+  "for": "[claude] Return NotFound for a deleted media file that was never uploaded",
+  "area": "fix"
+ },
+ "lexbox#3171": {
+  "title": "Entry filters missing a writing system give a clear error",
+  "for": "[claude] Reject an entry filter on a writing-system field with no writing system",
+  "area": "fix"
+ },
+ "lexbox#3170": {
+  "title": "Unsaved text is kept when its field disappears while focused",
+  "for": "[claude] Let a rich-text field commit when it is removed while focused",
+  "area": "data"
+ },
+ "lexbox#3169": {
+  "title": "Editing a text field after its value is replaced no longer errors",
+  "for": "[claude] Re-resolve the rich-text cursor when a field's value is replaced",
+  "area": "fix"
+ },
+ "lexbox#3166": {
+  "title": "Fewer noisy error reports sent from the app",
+  "for": "[claude] Cut noise from FW Lite error reports",
+  "area": "backstage"
+ },
+ "lexbox#3168": {
+  "title": "Expected failures show plain messages instead of error toasts",
+  "for": "[claude] Show expected FW Lite failures as plain states, not errors",
+  "area": "fix"
+ },
+ "lexbox#3165": {
+  "title": "Project dropdown lists FW Lite projects before FieldWorks ones",
+  "for": "Sort the project dropdown by type, FW Lite projects first",
+  "area": "feature"
+ },
+ "lexbox#3164": {
+  "title": "Analytics turned off in iOS and Android smoke tests",
+  "for": "Turn analytics off in the iOS and Android smoke tests",
+  "area": "backstage"
  }
 }
