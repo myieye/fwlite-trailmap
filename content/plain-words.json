@@ -3491,7 +3491,7 @@
  },
  "lexbox#3142": {
   "title": "Lexicon tab icon stays visible in dark themes",
-  "for": "[claude] Use the reversed FW Lite logo for Lexicon tabs in dark themes",
+  "for": "[claude] Use a FW Lite tab icon that shows on dark themes",
   "area": "fix"
  },
  "lexbox#3141": {
@@ -3681,12 +3681,27 @@
  },
  "lexbox#3179": {
   "title": "Tests for example sentences lost when a merged entry is deleted",
-  "for": "Add skipped tests for example sentences lost under a deleted entry",
+  "for": "Add tests for example sentences lost under a deleted entry",
   "area": "backstage"
  },
  "lexbox#3177": {
   "title": "Webonary can sign in with Lexbox and read your projects",
   "for": "Add Webonary OAuth client",
   "area": "feature"
+ },
+ "lexbox#3181": {
+  "title": "Notification toasts show with proper styling again",
+  "for": "[claude] Fix toasts rendering unstyled at the bottom of the page",
+  "area": "fix"
+ },
+ "lexbox#3180": {
+  "title": "Send/Receive accepts OAuth login tokens without a server error",
+  "for": "Accept OAuth Bearer tokens on the hg proxy routes",
+  "area": "fix"
+ },
+ "harmony#187": {
+  "title": "Example sentences keep their data when a parent entry is deleted",
+  "for": "Keep the children of a projected row that moves off a deleted parent",
+  "area": "data"
  }
 }
