@@ -3431,8 +3431,8 @@
  },
  "lexbox#3108": {
   "title": "Large entry lists load in chunks using much less memory",
-  "for": "[claude] Stream CRDT entry lists in chunks",
-  "area": "backstage"
+  "for": "Stream CRDT entry lists in chunks",
+  "area": "feature"
  },
  "lexbox#3106": {
   "title": "Unused test-only filter code removed",
@@ -3491,7 +3491,7 @@
  },
  "lexbox#3142": {
   "title": "Lexicon tab icon stays visible in dark themes",
-  "for": "[claude] Use a FW Lite tab icon that shows on dark themes",
+  "for": "Use a FW Lite tab icon that shows on dark themes",
   "area": "fix"
  },
  "lexbox#3141": {
@@ -3631,7 +3631,7 @@
  },
  "lexbox#3173": {
   "title": "Filters can match text ignoring case or accents like search",
-  "for": "[claude] Add Gridify text operators that match like search",
+  "for": "Add Gridify text operators that match like search",
   "area": "feature"
  },
  "lexbox#3172": {
@@ -3703,5 +3703,50 @@
   "title": "Example sentences keep their data when a parent entry is deleted",
   "for": "Keep the children of a projected row that moves off a deleted parent",
   "area": "data"
+ },
+ "lexbox#3191": {
+  "title": "Removed the old Language Forge database connection from the server",
+  "for": "Remove the LfClassic API and MongoDB connections",
+  "area": "backstage"
+ },
+ "lexbox#3184": {
+  "title": "Dialogs and drawers stack in the order they opened",
+  "for": "[claude] Stack dialogs and drawers in the order they open",
+  "area": "fix"
+ },
+ "lexbox#3186": {
+  "title": "Backend can search definitions and examples on request",
+  "for": "[claude] Search definitions and examples on request (backend)",
+  "area": "backstage"
+ },
+ "lexbox#3185": {
+  "title": "Search matches are highlighted in the entry list",
+  "for": "Highlight search matches in the FW Lite entry list",
+  "area": "feature"
+ },
+ "lexbox#3192": {
+  "title": "Dev import button works for projects that also have an online copy",
+  "for": "Import FwData projects by code in the dev-only import button",
+  "area": "backstage"
+ },
+ "lexbox#3189": {
+  "title": "Invalid writing systems report an error instead of crashing",
+  "for": "Stop writing system validation from crashing on FwData writing systems",
+  "area": "fix"
+ },
+ "lexbox#3188": {
+  "title": "Manage Custom Views reopens after being swiped closed on mobile",
+  "for": "[claude] Let Manage Custom Views reopen after it is swiped closed",
+  "area": "fix"
+ },
+ "lexbox#3183": {
+  "title": "Empty or failed Browse list offers Clear filters or Try again",
+  "for": "[claude] Give the empty and failed Browse list a way out",
+  "area": "feature"
+ },
+ "harmony#188": {
+  "title": "Search index can tell when tables were fully rebuilt",
+  "for": "[claude] Flag projected entity batches that refill emptied tables",
+  "area": "backstage"
  }
 }
