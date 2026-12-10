@@ -3746,7 +3746,47 @@
  },
  "harmony#188": {
   "title": "Search index can tell when tables were fully rebuilt",
-  "for": "[claude] Flag projected entity batches that refill emptied tables",
+  "for": "Flag projected entity batches that refill emptied tables",
   "area": "backstage"
+ },
+ "lexbox#3202": {
+  "title": "Fixed a Safari-only failure in a dialog focus test",
+  "for": "Fix the WebKit-only failure of the dialog focus-return test",
+  "area": "backstage"
+ },
+ "lexbox#3200": {
+  "title": "Reopening a project after its cache expires no longer clashes",
+  "for": "[claude] Dispose an evicted FwData cache before reloading or closing the project",
+  "area": "fix"
+ },
+ "lexbox#3198": {
+  "title": "A sync deleting a sense no longer breaks your unsaved edit",
+  "for": "Don't throw when a sync deletes a sense with an unsaved edit",
+  "area": "fix"
+ },
+ "lexbox#3197": {
+  "title": "Unnamed authors show as Unknown; entry history hides redundant actions",
+  "for": "Show unnamed authors as Unknown and hide entry actions in entry history",
+  "area": "fix"
+ },
+ "lexbox#3196": {
+  "title": "A failed Google sign-in returns you to the login page with a message",
+  "for": "[claude] Redirect failed Google sign-ins to the login page instead of a 500",
+  "area": "fix"
+ },
+ "lexbox#3195": {
+  "title": "Browse loads its entry list once instead of twice",
+  "for": "[claude] Don't query the Browse entry list until writing systems load",
+  "area": "fix"
+ },
+ "lexbox#3194": {
+  "title": "Keyboard no longer covers the app on Android 10 and older",
+  "for": "[claude] Keep the keyboard from covering FW Lite on Android 10 and older",
+  "area": "fix"
+ },
+ "lexbox#3193": {
+  "title": "No blank gap between editor drawer and Android keyboard",
+  "for": "[claude] Stop drawers leaving a gap above the Android keyboard",
+  "area": "fix"
  }
 }
