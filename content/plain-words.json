@@ -3740,9 +3740,9 @@
   "area": "fix"
  },
  "lexbox#3183": {
-  "title": "Empty or failed Browse list offers Clear filters or Try again",
-  "for": "[claude] Give the empty and failed Browse list a way out",
-  "area": "feature"
+  "title": "Failed Browse loads offer Try again; unread filter stays visible",
+  "for": "Add Try again to failed Browse loads and keep the unread pill visible",
+  "area": "fix"
  },
  "harmony#188": {
   "title": "Search index can tell when tables were fully rebuilt",
@@ -3788,5 +3788,40 @@
   "title": "No blank gap between editor drawer and Android keyboard",
   "for": "[claude] Stop drawers leaving a gap above the Android keyboard",
   "area": "fix"
+ },
+ "lexbox#3204": {
+  "title": "Writing systems hidden or deleted in FieldWorks now sync correctly",
+  "for": "[claude] Sync writing systems hidden or deleted in FieldWorks",
+  "area": "data"
+ },
+ "harmony#189": {
+  "title": "Remove the unused commit hash chain to speed up syncing",
+  "for": "Drop the commit hash chain",
+  "area": "backstage"
+ },
+ "harmony#193": {
+  "title": "Opening a project checks for unsafe foreign key delete actions",
+  "for": "[claude] Throw when a projected foreign key has a delete action",
+  "area": "backstage"
+ },
+ "harmony#191": {
+  "title": "Rows that point at each other no longer fail to sync",
+  "for": "[claude] Defer foreign key checks in every projection batch",
+  "area": "data"
+ },
+ "harmony#192": {
+  "title": "Remove unneeded foreign key ordering from projection",
+  "for": "[claude] Remove the foreign key ordering from projection",
+  "area": "backstage"
+ },
+ "harmony#194": {
+  "title": "Clearer error naming the rows when a foreign key check fails",
+  "for": "[claude] Name the rows when a deferred FK check fails",
+  "area": "backstage"
+ },
+ "harmony#190": {
+  "title": "Synced deletes no longer lose rows that moved to another parent",
+  "for": "Defer foreign key checks in projection batches that delete",
+  "area": "data"
  }
 }
