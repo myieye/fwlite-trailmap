@@ -3823,5 +3823,15 @@
   "title": "Synced deletes no longer lose rows that moved to another parent",
   "for": "Defer foreign key checks in projection batches that delete",
   "area": "data"
+ },
+ "harmony#196": {
+  "title": "Large deletes are slow because each one scans all snapshots",
+  "for": "Deletes still scan `Snapshots` once each after #181 (SIL.Harmony 0.2.1-rc.517)",
+  "area": "data"
+ },
+ "lexbox#3206": {
+  "title": "Select Lexicon updates when FW Lite sign-in changes",
+  "for": "Emit a Lexicon extension event when FW Lite sign-in changes",
+  "area": "feature"
  }
 }
