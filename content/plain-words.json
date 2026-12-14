@@ -3833,5 +3833,10 @@
   "title": "Select Lexicon updates when FW Lite sign-in changes",
   "for": "Emit a Lexicon extension event when FW Lite sign-in changes",
   "area": "feature"
+ },
+ "lexbox#3216": {
+  "title": "Small FW Lite logo looks smooth instead of jagged",
+  "for": "[claude] Use PNGs for the small FW Lite logo",
+  "area": "fix"
  }
 }
