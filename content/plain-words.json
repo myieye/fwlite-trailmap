@@ -3505,8 +3505,8 @@
   "area": "feature"
  },
  "lexbox#3136": {
-  "title": "Server job scheduler upgraded to Quartz 4",
-  "for": "[claude] Upgrade to Quartz 4.7 and AppAny Quartz migrations 0.6.3",
+  "title": "Server job scheduler upgraded and .NET security patches applied",
+  "for": "[claude] Upgrade to Quartz 4.7, drop the scheduler UI, apply .NET security patches",
   "area": "backstage"
  },
  "lexbox#3137": {
@@ -3805,13 +3805,13 @@
   "area": "backstage"
  },
  "harmony#191": {
-  "title": "Rows that point at each other no longer fail to sync",
-  "for": "[claude] Defer foreign key checks in every projection batch",
+  "title": "Entries that point at each other no longer fail to sync",
+  "for": "Defer foreign key checks in every projection batch",
   "area": "data"
  },
  "harmony#192": {
-  "title": "Remove unneeded foreign key ordering from projection",
-  "for": "[claude] Remove the foreign key ordering from projection",
+  "title": "Unneeded foreign key ordering removed from projection",
+  "for": "Remove the foreign key ordering from projection",
   "area": "backstage"
  },
  "harmony#194": {
@@ -3837,6 +3837,26 @@
  "lexbox#3216": {
   "title": "Small FW Lite logo looks smooth instead of jagged",
   "for": "[claude] Use PNGs for the small FW Lite logo",
+  "area": "fix"
+ },
+ "lexbox#3220": {
+  "title": "Model-change tests check the current sample project snapshot",
+  "for": "[claude] Round-trip the live sena-3 snapshot, not the newest dated one",
+  "area": "backstage"
+ },
+ "lexbox#2366": {
+  "title": "Rethink how dated sample-project snapshot tests work",
+  "for": "Rethink the dated sena-3 snapshot test pattern",
+  "area": "backstage"
+ },
+ "lexbox#3217": {
+  "title": "Docs site shows the Lexbox logo and favicon",
+  "for": "[claude] Show the Lexbox logo on the docs site",
+  "area": "feature"
+ },
+ "lexbox#3218": {
+  "title": "Renumbered homograph is reported when a new entry is created",
+  "for": "Report the renumbered entry when creating a homograph promotes it",
   "area": "fix"
  }
 }
