@@ -3858,5 +3858,15 @@
   "title": "Renumbered homograph is reported when a new entry is created",
   "for": "Report the renumbered entry when creating a homograph promotes it",
   "area": "fix"
+ },
+ "lexbox#3221": {
+  "title": "Morph type filter shows how many entries use each type",
+  "for": "Show entry counts in the morph type filter",
+  "area": "feature"
+ },
+ "harmony#197": {
+  "title": "Deleting entries stays fast in very large projects",
+  "for": "Index snapshot references so deletes stop scanning every snapshot",
+  "area": "data"
  }
 }
