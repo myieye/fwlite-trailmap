@@ -3868,5 +3868,45 @@
   "title": "Deleting entries stays fast in very large projects",
   "for": "Index snapshot references so deletes stop scanning every snapshot",
   "area": "data"
+ },
+ "lexbox#3230": {
+  "title": "Task drawer shows the whole focused field on Safari",
+  "for": "Show the whole focused field in the task drawer on WebKit",
+  "area": "fix"
+ },
+ "lexbox#3229": {
+  "title": "Faster lint check when verifying a fresh checkout",
+  "for": "Lint with multiple threads in task verify",
+  "area": "backstage"
+ },
+ "lexbox#3226": {
+  "title": "Update the CRDT sync library to a newer release",
+  "for": "[claude] Update Harmony to 0.2.1-rc.556",
+  "area": "backstage"
+ },
+ "lexbox#3231": {
+  "title": "Stay logged in to FW Lite for 90 days without opening it",
+  "for": "[claude] Extend refresh tokens to 90 days",
+  "area": "feature"
+ },
+ "lexbox#3227": {
+  "title": "Semantic domain picked in a task is kept on phones",
+  "for": "[claude] Keep a picked semantic domain in the task drawer on phones",
+  "area": "fix"
+ },
+ "lexbox#3225": {
+  "title": "Task drawer buttons stay reachable on short phone screens",
+  "for": "[claude] Keep the task drawer's buttons on screen on short screens",
+  "area": "fix"
+ },
+ "harmony#198": {
+  "title": "Deleting thousands of entries at once is much faster",
+  "for": "[claude] Batch referrer lookups and index snapshot references",
+  "area": "data"
+ },
+ "lexbox#3224": {
+  "title": "Circumfix entries made in FW Lite may lack parts in FieldWorks",
+  "for": "[claude] FwData bridge skips liblcm's morph type side effects",
+  "area": "data"
  }
 }
