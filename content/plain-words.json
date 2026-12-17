@@ -3908,5 +3908,10 @@
   "title": "Circumfix entries made in FW Lite may lack parts in FieldWorks",
   "for": "[claude] FwData bridge skips liblcm's morph type side effects",
   "area": "data"
+ },
+ "lexbox#3199": {
+  "title": "Extensions can see when a lexicon's entries have changed",
+  "for": "Send a Platform.Bible event when a FW Lite lexicon's entries change",
+  "area": "feature"
  }
 }
