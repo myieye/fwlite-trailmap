@@ -3913,5 +3913,10 @@
   "title": "Extensions can see when a lexicon's entries have changed",
   "for": "Send a Platform.Bible event when a FW Lite lexicon's entries change",
   "area": "feature"
+ },
+ "lexbox#3234": {
+  "title": "Search and the UI update the old entry after a sense moves",
+  "for": "[claude] Update the old entry when a sense or example moves",
+  "area": "fix"
  }
 }
