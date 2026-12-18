@@ -3486,7 +3486,7 @@
  },
  "lexbox#3139": {
   "title": "Search results swap in at once instead of flashing blank rows",
-  "for": "[claude] Swap search results in once instead of flashing skeletons",
+  "for": "Swap search results in once instead of flashing skeletons",
   "area": "feature"
  },
  "lexbox#3142": {
@@ -3918,5 +3918,15 @@
   "title": "Search and the UI update the old entry after a sense moves",
   "for": "[claude] Update the old entry when a sense or example moves",
   "area": "fix"
+ },
+ "lexbox#3236": {
+  "title": "Complex form links show the linked entry's current headword",
+  "for": "[claude] Show complex form links with the linked entries' current headwords",
+  "area": "feature"
+ },
+ "lexbox#3237": {
+  "title": "A component link can't point to a sense from another entry",
+  "for": "[claude] Link a component sense to its own entry in CRDT",
+  "area": "data"
  }
 }
