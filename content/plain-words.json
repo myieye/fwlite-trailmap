@@ -3928,5 +3928,10 @@
   "title": "A component link can't point to a sense from another entry",
   "for": "[claude] Link a component sense to its own entry in CRDT",
   "area": "data"
+ },
+ "lexbox#3246": {
+  "title": "Tracking edits that behave differently in FieldWorks and FW Lite",
+  "for": "[claude] FwData vs CRDT vs FLEx behavior differences",
+  "area": "backstage"
  }
 }
