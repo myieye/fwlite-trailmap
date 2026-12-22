@@ -3933,5 +3933,35 @@
   "title": "Tracking edits that behave differently in FieldWorks and FW Lite",
   "for": "[claude] FwData vs CRDT vs FLEx behavior differences",
   "area": "backstage"
+ },
+ "lexbox#3253": {
+  "title": "Project links opened from Word go to the project when signed in",
+  "for": "[claude] Send signed-in users to the login page's return URL",
+  "area": "fix"
+ },
+ "lexbox#3252": {
+  "title": "Starting FW Lite again switches to the running app, not a crash",
+  "for": "[claude] Switch to the running FW Lite instead of crashing on a second launch",
+  "area": "fix"
+ },
+ "lexbox#3247": {
+  "title": "Sync no longer fails after clearing a value in a code like es-419",
+  "for": "[claude] Fix sync failing when a value is cleared in a writing system ending in a digit",
+  "area": "data"
+ },
+ "lexbox#3250": {
+  "title": "No 'Add to dictionary' row for words that already exist",
+  "for": "[claude] Hide \"Add to dictionary\" for existing words and tidy the entry list's empty state",
+  "area": "feature"
+ },
+ "lexbox#3251": {
+  "title": "Search can also list results from definitions and examples",
+  "for": "[claude] List results from definitions and examples after the word results",
+  "area": "feature"
+ },
+ "lexbox#3249": {
+  "title": "Search highlighting matches the entries the search lists",
+  "for": "[claude] Match the backend's search rules when highlighting",
+  "area": "fix"
  }
 }
