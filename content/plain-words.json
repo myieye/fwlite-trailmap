@@ -3963,5 +3963,10 @@
   "title": "Search highlighting matches the entries the search lists",
   "for": "[claude] Match the backend's search rules when highlighting",
   "area": "fix"
+ },
+ "lexbox#3255": {
+  "title": "Project pages load when the description contains an email address",
+  "for": "[claude] Fix project pages failing to load when the description has an email",
+  "area": "fix"
  }
 }
