@@ -3968,5 +3968,10 @@
   "title": "Project pages load when the description contains an email address",
   "for": "[claude] Fix project pages failing to load when the description has an email",
   "area": "fix"
+ },
+ "lexbox#3263": {
+  "title": "Renamed semantic domains show their current title in the editor",
+  "for": "Show current semantic domain titles in the entry editor",
+  "area": "fix"
  }
 }
